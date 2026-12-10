@@ -4812,13 +4812,13 @@ terrain:
           - [ 12.17101, 51.27632 ]
         height_m: -0.7
         width_m: 24
-        source: "Schürger 2015, 217-219: trial trenches 1-4; a shallow hollow dirt road, wheel tracks over 19.9 m, 24 m from ditch to ditch; the north ditch 0.32-0.64 m below the road bed and 0.99-1.42 m below the field. Route from the 1710 field boundary map: straight 1,350 m to the Gustav Adolf memorial, then east and north to the Leipzig bridge (Schürger Fig. 55, georeferenced)"
+        source: "Schürger 2015, 217-219: trial trenches 1-4; a shallow hollow dirt road, wheel tracks over 19.9 m, 24 m from the road ditch to the modern drain; the north ditch 0.32-0.64 m below the road bed and 0.99-1.42 m below the field. Route from the 1710 field boundary map: straight 1,350 m to the Gustav Adolf memorial, then east and north to the Leipzig bridge (Schürger Fig. 55, georeferenced)"
         estimate: false
   ground:
     default:
       kind: ploughland
       text: "Open, unfenced fields of deep loess black earth in long strips. By mid-November the harvest was in: most strips were stubble or freshly ploughed, some had young winter rye or wheat sown in October, and the fallow was rough grazing. No hedges or fences; after autumn rain the loess turns sticky, heavy going for guns and wagons"
-      source: 'Schürger 2015, 172 ("In November 1632 the field crop was already harvested leaving almost no vegetation"; no walls, trees or hedges reported on the battlefield) and 207 (the Via Regia too muddy to charge along, Piccolomini); Merian 1650 view of Lützen (open strip fields); Helmholtz Centre UFZ, Chernozem (soil of the year 2005: loess black earth of the Central German dry region)'
+      source: 'Schürger 2015, 172 ("In November 1632 the field crop was already harvested leaving almost no vegetation"; no walls, trees or hedges reported on the battlefield) and 211 (the Via Regia too muddy to charge along, Piccolomini); Merian 1650 view of Lützen (open strip fields); Helmholtz Centre UFZ, Chernozem (soil of the year 2005: loess black earth of the Central German dry region)'
       estimate: true
       why: The share of stubble, winter grain and fallow is reasoned from the three-field system of the region, not recorded; which strip was which cannot be mapped
     areas:
@@ -4906,7 +4906,7 @@ terrain:
           - [ 12.18008, 51.2596 ]
           - [ 12.18069, 51.25998 ]
           - [ 12.18091, 51.2605 ]
-        text: A small wood east of the Floßgraben, gone today
+        text: "A small wood about 300 m east of the Floßgraben and, by Schürger's reckoning, 1,200 m south-east of the Imperial line; gone today. Older histories took it for the wood on the far Imperial left where Holk wanted to post 1,000 musketeers, and the 1633 Relation names it as a Swedish gun position; Schürger shows it lay too far from the field for either. The little wood that mattered on that flank was at Großgöttern."
         source: Schürger 2015, 202-203 (300 m east of the Floßgraben, from a 1903 plane-table map; named as a Swedish gun position in the 1633 Relation and Theatrum Europaeum)
         estimate: true
         why: Its 1632 extent is unknown; drawn as a round wood about 230 m across, its west edge 300 m from the canal as Schürger gives it (his Fig. 55 draws it further east)
@@ -5233,7 +5233,7 @@ terrain:
           - [ 12.16832, 51.22867 ]
           - [ 12.16847, 51.22858 ]
           - [ 12.16855, 51.2286 ]
-        text: "A canal about 3 m wide, dug in the 1570s to float timber to Leipzig, with grassy banks: an obstacle that horse and guns had to cross at its bridges and fords."
+        text: "A canal about 3 m wide, dug in 1578-1580 to float timber to Leipzig, with trees along its banks: an obstacle that horse and guns had to cross at its bridges and fords."
         source: Schürger 2015, 202 (trees along the canal, from the copperplates; float-wood stored along its length)
         estimate: true
         why: The 1710 field map shows no meadows along the canal, so only a 20 m strip is drawn
@@ -5984,21 +5984,6 @@ terrain:
         source: "Reasoned: villages of the Leipzig plain were ringed by gardens and orchards (as round Lützen on Merian's 1650 view and the 1710 map)"
         estimate: true
         why: No 1632 village plan is known; a 35 m ring round the drawn core is assumed
-      - kind: woods
-        name: Schkeitbar wood
-        polygon:
-          - [ 12.1741, 51.2594 ]
-          - [ 12.1768, 51.2597 ]
-          - [ 12.1786, 51.2584 ]
-          - [ 12.1789, 51.2561 ]
-          - [ 12.1772, 51.2545 ]
-          - [ 12.1748, 51.2546 ]
-          - [ 12.1736, 51.2566 ]
-          - [ 12.1741, 51.2594 ]
-        text: A wood about 1,200 m south-east of the Imperial lines, across the Floßgraben. Older accounts named it; the archaeological surveys (Schürger) showed that the Skölziger Holz, a much smaller copse closer in, was the wood that shaped the deployments on the eastern flank.
-        source: Given by the editor, after Schürger (2015); drawn across the Floßgraben, about 1,200 m south-east of the Imperial left wing
-        estimate: true
-        why: Only its distance and direction are known; its outline is drawn round that point.
   features:
     - kind: road
       name: Via Regia
@@ -6038,7 +6023,7 @@ terrain:
         - [ 12.14463, 51.26124 ]
         - [ 12.15145, 51.26522 ]
         - [ 12.15732, 51.26866 ]
-      source: Fleetwood (1632) via Schürger 2015; Imperial musketeers fired from the road ditches. Archaeology found the north ditch 1.6-1.8 m wide and no sign of the 'double trench' of later accounts
+      source: Fleetwood (1632) via Schürger 2015 (a ditch on either side of the road); Poyntz, the one eyewitness to put musketeers in a ditch (Schürger 2015, 211). Archaeology found the north ditch 1.6-1.8 m wide and no sign of the 'double trench' of later accounts
     - kind: ditch
       name: Road ditch (south side)
       line:
@@ -6108,7 +6093,7 @@ terrain:
         - [ 12.13995, 51.2564 ]
         - [ 12.14, 51.258 ]
         - [ 12.14005, 51.25945 ]
-      source: "Wall course from the 1710 field boundary map as drawn by Schürger 2015 (Fig. 55, 58), georeferenced to 5 m on the castle and two Floßgraben bridges, then fitted to the ring streets that replaced it (Promenade on the east, Kuckhoffstraße on the west; OpenStreetMap). The Imperials fired on the Swedes from the walls (Vitzthum, via Schürger 2015, 206); Merian 1650 shows a low wall with gates (estimate: Fitted within about 10 m; the 1710 map draws a simple outline)"
+      source: "Town outline from the 1710 field boundary map as drawn by Schürger 2015 (Fig. 55, 58; the map draws the town's edge, not its wall), georeferenced to 5 m on the castle and two Floßgraben bridges, then fitted to the ring streets that replaced it (Promenade on the east, Kuckhoffstraße on the west; OpenStreetMap). The Imperials fired on the Swedes from the walls (Vitzthum, via Schürger 2015, 206); Merian 1650 shows a low wall with gates (estimate: Fitted within about 10 m; the 1710 map draws a simple outline)"
     - kind: gate
       name: Leipzig Gate (Obertor)
       at: [ 12.14152, 51.25958 ]
@@ -6257,7 +6242,7 @@ terrain:
         - [ 12.1415, 51.25932 ]
         - [ 12.14148, 51.25889 ]
         - [ 12.1421, 51.25887 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6269,7 +6254,7 @@ terrain:
         - [ 12.14008, 51.25822 ]
         - [ 12.14105, 51.25816 ]
         - [ 12.1413, 51.25817 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6280,7 +6265,7 @@ terrain:
         - [ 12.14149, 51.25883 ]
         - [ 12.14143, 51.25771 ]
         - [ 12.14186, 51.25771 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6293,7 +6278,7 @@ terrain:
         - [ 12.14199, 51.25773 ]
         - [ 12.14201, 51.25741 ]
         - [ 12.1421, 51.25741 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6303,7 +6288,7 @@ terrain:
         - [ 12.14143, 51.25766 ]
         - [ 12.14143, 51.25703 ]
         - [ 12.1416, 51.25703 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6312,7 +6297,7 @@ terrain:
         - [ 12.14143, 51.25697 ]
         - [ 12.14143, 51.25676 ]
         - [ 12.14199, 51.25676 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6325,7 +6310,7 @@ terrain:
         - [ 12.14209, 51.25648 ]
         - [ 12.14239, 51.25645 ]
         - [ 12.14293, 51.25644 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6342,7 +6327,7 @@ terrain:
         - [ 12.14303, 51.256 ]
         - [ 12.1436, 51.25587 ]
         - [ 12.14375, 51.25587 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6361,7 +6346,7 @@ terrain:
         - [ 12.14007, 51.25817 ]
         - [ 12.13999, 51.25579 ]
         - [ 12.14091, 51.25563 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6374,7 +6359,7 @@ terrain:
         - [ 12.1426, 51.25545 ]
         - [ 12.14256, 51.25534 ]
         - [ 12.14265, 51.25534 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6409,7 +6394,7 @@ terrain:
         - [ 12.14105, 51.25557 ]
         - [ 12.14122, 51.25531 ]
         - [ 12.14148, 51.25531 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       settlement: Lützen
       polygon:
@@ -6419,7 +6404,7 @@ terrain:
         - [ 12.14, 51.25568 ]
         - [ 12.14086, 51.25528 ]
         - [ 12.14107, 51.25526 ]
-      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
+      source: Space between the streets inside the wall (OpenStreetMap street plan), less a 5 m wall zone; the town had about 300 houses (German Wikipedia) and was burnt by the Imperial musketeers during the battle (Fleetwood 1632 via Schürger 2015, 206)
     - kind: block
       name: Suburb south of the Mühlgraben (west of the road)
       settlement: Lützen
@@ -8946,7 +8931,7 @@ units:
       - { t: 1632-11-16T09:45, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 160, depth_m: 20 }
       - { t: 1632-11-16T10:30, at: [12.17047, 51.26878], facing: 320, state: formed, frontage_m: 160, depth_m: 20 }
       - { t: 1632-11-16T10:45, at: [12.16900, 51.27450], facing: 300, state: engaged, frontage_m: 160, depth_m: 20, note: "Charges the Croat screen near the Leipzig bridge" }
-      - { t: 1632-11-16T11:30, at: [12.17350, 51.27950], facing: 20, state: moving, frontage_m: 160, depth_m: 20, note: "Pursuit beyond the Floßgraben" }
+      - { t: 1632-11-16T11:30, at: [12.17350, 51.27950], facing: 20, state: moving, frontage_m: 160, depth_m: 20, note: "Pursues the Croats a good way, then returns to the battle" }
       - { t: 1632-11-16T12:30, at: [12.16750, 51.27750], facing: 250, state: engaged, frontage_m: 160, depth_m: 20 }
       - { t: 1632-11-16T13:15, at: [12.16900, 51.26650], facing: 200, state: routed, frontage_m: 160, depth_m: 20 }
       - { t: 1632-11-16T15:30, at: [12.16500, 51.27250], facing: 300, state: engaged, frontage_m: 160, depth_m: 20 }
@@ -9286,7 +9271,7 @@ units:
     echelon: company
     track:
       - { t: 1632-11-16T07:00, at: [12.14546, 51.26252], facing: 150, state: formed, frontage_m: 150, depth_m: 30 }
-      - { t: 1632-11-16T09:15, at: [12.14546, 51.26252], facing: 150, state: engaged, frontage_m: 150, depth_m: 30, note: "14 to 17 guns, by different sources" }
+      - { t: 1632-11-16T09:15, at: [12.14546, 51.26252], facing: 150, state: engaged, frontage_m: 150, depth_m: 30, note: "9 to 17 guns, by different sources" }
       - { t: 1632-11-16T16:00, at: [12.14546, 51.26252], facing: 150, state: routed, frontage_m: 150, depth_m: 30, note: "Taken by the Green Brigade; its guns turned on the Imperials" }
       - { t: 1632-11-16T16:45, at: [12.14546, 51.26252], facing: 150, state: engaged, frontage_m: 150, depth_m: 30, note: "Retaken by Imperial foot" }
       - { t: 1632-11-16T17:30, at: [12.14546, 51.26252], facing: 150, state: formed, frontage_m: 150, depth_m: 30, note: "Left on the field that night: no horses to draw the guns" }
@@ -9335,8 +9320,8 @@ units:
       - { t: 1632-11-16T18:00, at: [12.14591, 51.26499], facing: 135, state: formed, frontage_m: 153, depth_m: 40, strength: 650 }
   - id: imp-sq3
     side: imperials
-    name: "Foot squadron: Breuner (General of Artillery’s regiment)"
-    short: "GFZM Breuner"
+    name: "Foot squadron: Friedrich Breuner and Grana"
+    short: "Grana"
     type: infantry
     echelon: battalion
     strength: 1000
@@ -9350,8 +9335,8 @@ units:
       - { t: 1632-11-16T18:00, at: [12.14662, 51.26689], facing: 135, state: formed, frontage_m: 153, depth_m: 40, strength: 650 }
   - id: imp-sq4
     side: imperials
-    name: "Foot squadron: Friedrich Breuner and Grana"
-    short: "Grana"
+    name: "Foot squadron: Breuner (General of Artillery’s regiment)"
+    short: "GFZM Breuner"
     type: infantry
     echelon: battalion
     strength: 1000
@@ -9419,11 +9404,10 @@ units:
       - { t: 1632-11-16T18:00, at: [12.14450, 51.26528], facing: 135, state: formed, frontage_m: 100, depth_m: 30 }
   - id: imp-ditch-right
     side: imperials
-    name: "Musketeers in the road ditch (right centre)"
+    name: "Musketeers in the road ditch (right centre): ranks sent forward from the foot squadrons, not a unit of their own"
     short: "Ditch"
     type: musketeers
-    echelon: battalion
-    strength: 350
+    echelon: company
     track:
       - { t: 1632-11-16T07:00, at: [12.14935, 51.26400], facing: 135, state: formed, frontage_m: 300, depth_m: 10 }
       - { t: 1632-11-16T10:00, at: [12.14935, 51.26400], facing: 135, state: engaged, frontage_m: 300, depth_m: 10, note: "Skirmishing fire from the road ditch" }
@@ -9433,11 +9417,10 @@ units:
       - { t: 1632-11-16T18:00, at: [12.14672, 51.26498], facing: 135, state: formed, frontage_m: 300, depth_m: 10 }
   - id: imp-ditch-left
     side: imperials
-    name: "Musketeers in the road ditch (left centre, from Comargo’s regiment)"
+    name: "Musketeers in the road ditch (left centre): ranks sent forward from the foot squadrons, not a unit of their own"
     short: "Ditch"
     type: musketeers
-    echelon: battalion
-    strength: 350
+    echelon: company
     track:
       - { t: 1632-11-16T07:00, at: [12.15481, 51.26719], facing: 135, state: formed, frontage_m: 300, depth_m: 10 }
       - { t: 1632-11-16T10:30, at: [12.15481, 51.26719], facing: 135, state: engaged, frontage_m: 300, depth_m: 10 }
@@ -9527,6 +9510,26 @@ units:
       - { t: 1632-11-16T13:00, at: [12.15000, 51.27000], facing: 250, state: moving, frontage_m: 30, depth_m: 15, note: "Back to the right wing" }
       - { t: 1632-11-16T13:30, at: [12.14500, 51.26250], facing: 140, state: engaged, frontage_m: 30, depth_m: 15 }
       - { t: 1632-11-16T18:00, at: [12.14400, 51.26680], facing: 150, state: formed, frontage_m: 30, depth_m: 15 }
+  - id: imp-drost
+    side: imperials
+    name: "Drost’s harquebusiers"
+    short: "Drost"
+    type: cavalry
+    echelon: regiment
+    strength: 250
+    track:
+      - { t: 1632-11-16T07:00, at: [12.14180, 51.26740], facing: 150, state: formed, frontage_m: 60, depth_m: 15, note: "On the right wing beside Hagen (Trauttmansdorff’s list); its part in the fighting is not recorded" }
+      - { t: 1632-11-16T18:00, at: [12.14180, 51.26740], facing: 150, state: formed, frontage_m: 60, depth_m: 15 }
+  - id: imp-westfalen
+    side: imperials
+    name: "Westfalen’s harquebusiers (reserve)"
+    short: "Westfalen"
+    type: cavalry
+    echelon: regiment
+    strength: 150
+    track:
+      - { t: 1632-11-16T07:00, at: [12.14900, 51.26980], facing: 135, state: formed, frontage_m: 40, depth_m: 15, note: "In the second-line reserve (Trauttmansdorff’s list); its part in the fighting is not recorded" }
+      - { t: 1632-11-16T18:00, at: [12.14900, 51.26980], facing: 135, state: formed, frontage_m: 40, depth_m: 15 }
   - id: imp-tontinelli
     side: imperials
     name: "Tontinelli’s harquebusiers (reserve)"
@@ -9582,17 +9585,17 @@ units:
       - { t: 1632-11-16T11:30, at: [12.15820, 51.27270], facing: 105, state: engaged, frontage_m: 100, depth_m: 15 }
       - { t: 1632-11-16T12:15, at: [12.16100, 51.27000], facing: 110, state: engaged, frontage_m: 100, depth_m: 15, note: "Charges the Swedish Brigade’s right squadron" }
       - { t: 1632-11-16T12:45, at: [12.15900, 51.26940], facing: 110, state: engaged, frontage_m: 100, depth_m: 15, strength: 300 }
-      - { t: 1632-11-16T13:15, at: [12.15050, 51.26800], facing: 250, state: moving, frontage_m: 100, depth_m: 15, note: "To the right wing (Schürger); the German article has him stay on the left" }
+      - { t: 1632-11-16T13:15, at: [12.15050, 51.26800], facing: 250, state: moving, frontage_m: 100, depth_m: 15, note: "To the right wing (Schürger); the German article has him go the other way, from the Lützen side to the east" }
       - { t: 1632-11-16T13:45, at: [12.14680, 51.26450], facing: 150, state: engaged, frontage_m: 100, depth_m: 15 }
       - { t: 1632-11-16T16:30, at: [12.14600, 51.26380], facing: 150, state: engaged, frontage_m: 100, depth_m: 15 }
       - { t: 1632-11-16T18:00, at: [12.14400, 51.26680], facing: 150, state: formed, frontage_m: 100, depth_m: 15 }
   - id: imp-left-harq
     side: imperials
-    name: "Outer left-wing harquebusiers (Drost, Westfalen, Loyers, Leutersheim)"
-    short: "Harquebusiers"
+    name: "Leutersheim’s and Loyers’s harquebusiers"
+    short: "Leutersheim, Loyers"
     type: cavalry
     echelon: brigade
-    strength: 900
+    strength: 400
     track:
       - { t: 1632-11-16T07:00, at: [12.15850, 51.27450], facing: 100, state: formed, frontage_m: 180, depth_m: 15 }
       - { t: 1632-11-16T11:45, at: [12.15920, 51.27450], facing: 100, state: engaged, frontage_m: 180, depth_m: 15 }
@@ -9669,7 +9672,7 @@ units:
       - { t: 1632-11-16T11:45, at: [12.15200, 51.28450], facing: 140, state: moving, frontage_m: 280, depth_m: 15, note: "From Halle" }
       - { t: 1632-11-16T12:05, at: [12.15850, 51.27950], facing: 140, state: moving, frontage_m: 280, depth_m: 15 }
       - { t: 1632-11-16T12:20, at: [12.16250, 51.27650], facing: 150, state: engaged, frontage_m: 280, depth_m: 15, note: "Strikes the flank of the Swedish right wing" }
-      - { t: 1632-11-16T12:45, at: [12.15900, 51.27950], facing: 330, state: routed, frontage_m: 280, depth_m: 15, strength: 900, note: "Pappenheim falls; Sparr and Bönninghausen ride off" }
+      - { t: 1632-11-16T12:45, at: [12.15900, 51.27950], facing: 330, state: routed, frontage_m: 280, depth_m: 15, strength: 900, note: "Pappenheim falls; Bönninghausen rides off, Sparr refuses to fight" }
       - { t: 1632-11-16T13:30, at: [12.15000, 51.28600], facing: 330, state: routed, frontage_m: 280, depth_m: 15, strength: 600 }
   - id: pap-light
     side: imperials
@@ -9694,7 +9697,7 @@ units:
     strength: 2900
     track:
       - { t: 1632-11-16T17:30, at: [12.14400, 51.28500], facing: 150, state: moving, frontage_m: 400, depth_m: 40, note: "Marching from Halle since the morning" }
-      - { t: 1632-11-16T18:00, at: [12.14650, 51.27750], facing: 150, state: formed, frontage_m: 400, depth_m: 40, note: "Arrives after nightfall (between 18:00 and 20:00 by the sources)" }
+      - { t: 1632-11-16T18:00, at: [12.14650, 51.27750], facing: 150, state: formed, frontage_m: 400, depth_m: 40, note: "Arrives after or close to nightfall" }
 
 people:
   - id: gustavus
@@ -9743,7 +9746,7 @@ people:
       - { t: 1632-11-16T13:00, at: [12.15900, 51.26300] }
       - { t: 1632-11-16T13:30, at: [12.16000, 51.25900] }
     events:
-      - { t: 1632-11-16T12:50, kind: wounded, at: [12.15333, 51.26896], text: "Shot in the knee as his brigade is cut to pieces; carried off, he died at Naumburg a few days later." }
+      - { t: 1632-11-16T12:50, kind: wounded, at: [12.15333, 51.26896], text: "Shot in the knee as his brigade is cut to pieces; carried off, he died at Naumburg fifteen days later." }
   - id: wallenstein
     name: Albrecht von Wallenstein
     role: Generalissimo; commands the Imperial army and its right wing
@@ -9770,7 +9773,7 @@ people:
     track:
       - { t: 1632-11-16T07:00, with: imp-piccolomini }
     events:
-      - { t: 1632-11-16T12:45, kind: wounded, at: [12.15900, 51.26940], text: "Hit by a musket ball and two sword blows, by his nephew Silvio's letter; he fights on through the afternoon." }
+      - { t: 1632-11-16T14:30, kind: wounded, at: [12.15900, 51.26940], text: "Hit by a musket ball and two sword blows, by his nephew Silvio's letter, which gives no time; the German article puts it in the afternoon charges. He fights on." }
   - id: pappenheim
     name: Gottfried Heinrich zu Pappenheim
     role: Field marshal; brings his cavalry from Halle
@@ -9781,7 +9784,7 @@ people:
       - { t: 1632-11-16T13:15, at: [12.15200, 51.28400] }
     events:
       - { t: 1632-11-16T11:55, kind: arrives, at: [12.15850, 51.27950], text: "Arrives behind the Imperial left with the cavalry he has led through the night from Halle, about 2,300 to 3,000 horse by different counts." }
-      - { t: 1632-11-16T12:30, kind: wounded, at: [12.16150, 51.27650], text: "Mortally wounded in his first charge, by a heavy rifled musket ball by one account; his trumpeter carries him off. Accounts differ on when he died: in the coach taking him from the field (English Wikipedia) or the next morning, 17 November (German Wikipedia)." }
+      - { t: 1632-11-16T12:30, kind: wounded, at: [12.16150, 51.27650], text: "Mortally wounded in his first charge, by a falconet ball by the contemporary report (Schürger, from a bullet find, thinks a heavy wall gun or grapeshot more likely); his trumpeter carries him off. Accounts differ on when he died: in the coach taking him from the field (English Wikipedia) or the next morning, 17 November (German Wikipedia)." }
       - { t: 1632-11-16T13:15, kind: leaves, at: [12.15200, 51.28400], text: Carried from the field. }
   - id: isolani
     name: Johann Ludwig Hektor von Isolani
@@ -9794,7 +9797,7 @@ moments:
   - t: 1632-11-16T07:00
     title: Dawn on the plain of Lützen
     body:
-      - At first light (before dawn, by some accounts) Gustavus Adolphus breaks camp near the Rippach to attack Wallenstein, whose army is partly dispersed towards winter quarters. Pappenheim and part of the Imperial army are at Halle to the north-west, ordered back during the night. In the dark the Imperials have formed along the Via Regia north-east of Lützen and deepened the road ditches.
+      - At first light (before dawn, by some accounts) Gustavus Adolphus breaks camp near the Rippach to attack Wallenstein, whose army is partly dispersed towards winter quarters. Pappenheim and part of the Imperial army are at Halle to the north-west, ordered back during the night. In the dark the Imperials have formed along the Via Regia north-east of Lützen, with musketeers in the road ditches. Later accounts say they deepened the ditches into trenches; the excavated north ditch shows no sign of it.
       - It is 16 November by the Gregorian calendar used by the Imperials, and 6 November by the Julian calendar of Sweden and Protestant Germany. Times here are modern local time, following Schürger; contemporary clock times differ, sometimes by hours.
     facts:
       - ["Swedish army", "about 19,000: 18,738 (Wilson, via English Wikipedia) or 19,272 (Schürger); 20 heavy and 40 regimental guns"]
@@ -9823,7 +9826,7 @@ moments:
   - t: 1632-11-16T10:45
     title: The Finns scatter the Croats
     body:
-      - Gustavus opens the battle on his right. Stålhandske’s Finnish horse charge Isolani’s Croat screen and drive it back over the Floßgraben near the Leipzig bridge. The Croats rally later in the Imperial rear.
+      - Gustavus opens the battle on his right. Stålhandske’s Finnish horse charge Isolani’s Croat screen and drive it back. One regiment makes a stand north of the road; another is perhaps cornered and forced back over the Floßgraben at the Leipzig bridge. The Croats rally later in the Imperial rear.
     view: { center: [12.16800, 51.27400], size_km: [2, 1.4] }
   - t: 1632-11-16T11:15
     title: The Swedish right wheels against the Imperial left
@@ -9840,12 +9843,12 @@ moments:
     title: Pappenheim arrives
     body:
       - Pappenheim reaches the field from Halle with his cavalry, about 2,300 horse by the English Wikipedia article and about 3,000 by the German one, and rallies the Croats. He charges at once against the Swedish right, where the King seemed to be pressing hardest, while his light horse ride round the Swedish flank. Piccolomini counter-attacks the Swedish Brigade.
-      - The Swedish Wikipedia article, following older accounts, puts Pappenheim’s arrival at 15:00, after the King’s death. Most modern accounts, and the archaeology, put it around noon.
+      - The Swedish Wikipedia article, following older accounts, puts Pappenheim’s arrival at 15:00, after the King’s death. Schürger, from the Imperial eyewitnesses (Holk gives twelve o’clock), puts it around noon.
     view: { center: [12.16200, 51.27500], size_km: [2.4, 1.7] }
   - t: 1632-11-16T12:30
     title: Pappenheim falls
     body:
-      - Early in his charge Pappenheim is mortally wounded and carried off. Several of his regiments and their colonels give way. Sparr’s cuirassiers and Bönninghausen’s harquebusiers ride off, and Bönninghausen’s men loot their own baggage. Even so, the Swedish right-wing cavalry has been badly hurt and is falling back.
+      - Early in his charge Pappenheim is mortally wounded and carried off. Several of his regiments and their colonels give way. Bönninghausen’s harquebusiers ride off and loot their own baggage. Sparr’s cuirassiers refuse to fight, and leave the field later in the day. Even so, the Swedish right-wing cavalry has been badly hurt and is falling back.
     view: { center: [12.16200, 51.27500], size_km: [2.4, 1.7] }
   - t: 1632-11-16T12:55
     title: The death of Gustavus Adolphus
@@ -9869,12 +9872,12 @@ moments:
     title: The second Swedish attack
     body:
       - The Swedes attack again across the road. On the right, Knyphausen’s brigades retake the small battery and turn its guns on the Imperial left, which falls back out of range. Piccolomini leads repeated charges in this phase. The German Wikipedia article puts him on the eastern wing all afternoon; Schürger has his regiment at the windmills.
-      - On the left, Bernhard renews the attack on the gardens and the windmill battery. Meanwhile the Croats, having ridden round the Swedish right, fall on the Swedish baggage near Meuchen and are driven off.
+      - On the left, Bernhard renews the attack on the gardens and the windmill battery. Meanwhile the Croats, having ridden round the Swedish right, fall on the Swedish baggage near Meuchen; how that attack ended is not recorded.
     view: { center: [12.15500, 51.26500], size_km: [3.4, 2.4] }
   - t: 1632-11-16T16:00
     title: The windmills taken and retaken
     body:
-      - The Green Brigade storms the windmill battery and turns its guns on the Imperials. Wallenstein gathers his last foot and cuirassiers at the mills and retakes it; in this fighting his nephew Berthold von Waldstein or the artillery general Breuner (accounts differ) is mortally wounded. One Swedish brigade pursues the retreating Imperial foot into a last fire fight. Accounts of these hours are thin and contradictory.
+      - The Green Brigade storms the windmill battery and turns its guns on the Imperials. Wallenstein gathers his last foot and cuirassiers at the mills and retakes it; near the mills his nephew Berthold von Waldstein and the artillery general Breuner are both mortally wounded (when Waldstein was hit is not certain). One Swedish brigade pursues the retreating Imperial foot into a last fire fight. Accounts of these hours are thin and contradictory.
     view: { center: [12.14800, 51.26350], size_km: [1.6, 1.15] }
   - t: 1632-11-16T17:00
     title: Nightfall
@@ -9895,11 +9898,10 @@ notes:
   - Sources disagree widely on clock times, on strengths, on the order of the Swedish brigades, on whether Holk kept the Imperial left all day or went to the right when Pappenheim arrived, on where Piccolomini fought in the afternoon, and on how Gustavus died. The moments say where.
   - The Swedish order of battle shown here follows Brzezinski (Lützen 1632, Osprey 2001) as summarised and corrected by Schürger. The Osprey book itself was not consulted.
   - "How the ground was estimated. Today's elevation data (Copernicus GLO-30, 30 m) is a surface model: it reads roof tops and tree tops, and today's ground also holds motorways, railway embankments, landfills and lignite-mine spoil. So the 1632 ground is an estimate. Everything modern was cut out (built-up land, woods and scrub, pits and heaps, a 30-90 m strip along every motorway, railway, main road and tree-lined stream, and tree groups found as blobs more than 5.5 m above the surrounding ground), and the holes were filled from the ground around them while the whole was smoothed with a 350 m Gaussian. What is left is the broad landform: a plain falling gently from about 127 m south of the battlefield to about 117 m at the Floßgraben in the north-east, with a shallow valley along the Mühlgraben west of Lützen. Schürger measured 115.1-126.3 m across the battlefield, with slopes under 1%; the estimate gives 115.2-126.2 m there, and 121 m at the castle as published."
-  - "What was added back. Three small landforms the smoothing removes are put back from the sources: the windmill hill (a metre or less, Schürger), the spur Schürger calls Hill 126 (a metre, from a lighter smoothing of the same data), and the Via Regia as a hollow way about 0.7 m deep and 24 m wide from ditch to ditch, measured in Schürger's trial trenches. The Floßgraben, its arm to Lützen and the Mühlgraben are added as cuts 3 m wide; their depth (1.2-1.5 m) is a guess. The 1.5 m causeway the road crosses the Floßgraben on today dates from the late 18th century and is left out; Schürger found no sign of an older dike."
+  - "What was added back. Three small landforms the smoothing removes are put back from the sources: the windmill hill (a metre or less, Schürger), the spur Schürger calls Hill 126 (a metre, from a lighter smoothing of the same data), and the Via Regia as a hollow way about 0.7 m deep and 24 m wide from the north ditch to the modern drain (the south ditch is gone), measured in Schürger's trial trenches. The Floßgraben, its arm to Lützen and the Mühlgraben are added as cuts 3 m wide; their depth (1.2-1.5 m) is a guess. The 1.5 m causeway the road crosses the Floßgraben on today dates from the late 18th century and is left out; Schürger found no sign of an older dike."
   - "What the soldiers walked on. Open, unfenced ploughland on loess: harvested stubble, fresh ploughing, young winter grain and fallow in long strips, with no hedges. Which strip was which is not known, so the map shows one kind for the plain. Known exceptions: the gardens round Lützen with their mud walls, the marshy banks of the Mühlgraben west of the town, the Floßgraben with its steep banks and trees (crossed only at a few 3 m wide bridges), the small wood or orchard at the deserted village of Großgöttern, and the Skölziger Holz east of the canal. The village gardens and the meadow strips along the canals are reasoned guesses."
-  - The town. Lützen had about 300 houses inside a wall roughly 270 by 480 m, with gates north (Leipzig Gate), south (towards Weißenfels) and east. The wall line comes from the 1710 field boundary map Schürger redrew, fitted to the ring streets that replaced it; the streets and blocks inside follow today's plan, which keeps the medieval layout. The castle stood outside the wall to the south-west, in a moat fed by the Mühlgraben (filled in 1825). The town burned during the battle. The villages are drawn as their old cores only; their outlines are guesses from today's farmsteads.
-  - "Open doubts. Hill 126: Schürger's map puts its top about 600 m east of where the elevation data has its crest. The Skölziger Holz: his text puts it 300 m east of the canal, his map further east. The windmills: the 1710 map puts them about 30 m north-west of the Via Regia, some 100 m east of where the battle file draws them now. The road east of the Schwedenstein: the 1710 map has it run east along the 120 m line and then north to the Leipzig bridge, not straight north-east. Merian names two gates besides the Leipzig Gate, Lützkenthor and Knoblochs Thor, but which is which is not known, and his S. Wolfgang (a chapel outside the town) was not placed."
-  - "Two woods lay east of the field: the Schkeitbar wood, about 1,200 m south-east of the Imperial lines across the Floßgraben, and the Skölziger Holz. Schürger's surveys showed that the Skölziger Holz was a much smaller copse, closer in, and that it was this one that shaped the deployments on the eastern flank. The Schkeitbar wood's outline is an estimate round its known distance and direction."
+  - The town. Lützen had about 300 houses inside a wall roughly 270 by 480 m, with gates north (Leipzig Gate), south (towards Weißenfels) and east. The wall is drawn along the town's edge on the 1710 field boundary map Schürger redrew (the map itself shows no walls), fitted to the ring streets that replaced it; the streets and blocks inside follow today's plan, which keeps the medieval layout. The castle stood outside the wall to the south-west, in a moat fed by the Mühlgraben (filled in 1825). The town burned during the battle. The villages are drawn as their old cores only; their outlines are guesses from today's farmsteads.
+  - "Open doubts. Hill 126: Schürger's map puts its top about 600 m east of where the elevation data has its crest. The Skölziger Holz: his text puts it 300 m east of the canal and 1,200 m south-east of the Imperial line, his map further east; drawn 300 m from the canal, it lies about 1.5 km from the nearest Imperial unit here. The windmills: the 1710 map puts them about 30 m north-west of the Via Regia, some 100 m east of where the battle file draws them now. The road east of the Schwedenstein: the 1710 map has it run east along the 120 m line and then north to the Leipzig bridge, not straight north-east. Merian names two gates besides the Leipzig Gate, Lützkenthor and Knoblochs Thor, but which is which is not known, and his S. Wolfgang (a chapel outside the town) was not placed."
 sources:
   - title: "André Schürger, The Battle of Lützen: an examination of 17th century military material culture (PhD thesis, University of Glasgow, 2015)"
     url: https://theses.gla.ac.uk/6508/
