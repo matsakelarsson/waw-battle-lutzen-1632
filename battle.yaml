@@ -6068,9 +6068,12 @@ terrain:
       at: [ 12.15658, 51.2679 ]
       source: OpenStreetMap; granite boulder set after the battle where tradition puts the King's death (English and German Wikipedia), canopy by Schinkel 1837, chapel 1907
     - kind: hill
-      name: Hill 126 (approximate)
-      at: [ 12.16, 51.258 ]
-      source: The only noticeable rise, about 1,200 m south of the Imperial first line (Schürger 2015); placed approximately
+      name: Hill 126
+      named: false
+      line: [[12.1585, 51.261], [12.1615, 51.2585], [12.1645, 51.257], [12.1675, 51.2555]]
+      width_m: 500
+      text: "The only rise on the field anyone could notice, about 126 m high on a plain of 115 to 126 m: a long, low spur about 1,200 m south of the Imperial first line. No Protestant eyewitness mentions it, but it hid the Floßgraben from the Imperial line, which may have hampered the Imperial guns' first fire on the Swedes deploying beyond it. Drawn larger than it looks on the ground; where its crest runs is approximate."
+      source: Schürger 2015, 198 (Hill 126, the only barely visible elevation, 1,200 m south of the Imperial first line; it blocks the line of sight from the Imperial battle line to the Floßgraben) and Fig. 55; crest as the relief's ridge, placed approximately
     - kind: wall
       name: Town wall of Lützen
       line:
@@ -8927,8 +8930,8 @@ units:
     commander: stalhandske
     track:
       - { t: 1632-11-16T07:00, at: [12.12533, 51.24471], facing: 60, state: moving, frontage_m: 160, depth_m: 20 }
-      - { t: 1632-11-16T09:00, at: [12.15632, 51.24388], facing: 60, state: moving, frontage_m: 160, depth_m: 20 }
-      - { t: 1632-11-16T09:45, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 160, depth_m: 20 }
+      - { t: 1632-11-16T08:26, at: [12.15632, 51.24388], facing: 60, state: moving, frontage_m: 160, depth_m: 20 }
+      - { t: 1632-11-16T09:23, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 160, depth_m: 20 }
       - { t: 1632-11-16T10:30, at: [12.17047, 51.26878], facing: 320, state: formed, frontage_m: 160, depth_m: 20 }
       - { t: 1632-11-16T10:45, at: [12.16900, 51.27450], facing: 300, state: engaged, frontage_m: 160, depth_m: 20, note: "Charges the Croat screen near the Leipzig bridge" }
       - { t: 1632-11-16T11:30, at: [12.17350, 51.27950], facing: 20, state: moving, frontage_m: 160, depth_m: 20, note: "Pursues the Croats a good way, then returns to the battle" }
@@ -8946,7 +8949,7 @@ units:
     commander: gustavus
     track:
       - { t: 1632-11-16T07:00, at: [12.12271, 51.24399], facing: 60, state: moving, frontage_m: 300, depth_m: 16 }
-      - { t: 1632-11-16T09:49, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 300, depth_m: 16 }
+      - { t: 1632-11-16T09:26, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 300, depth_m: 16 }
       - { t: 1632-11-16T10:30, at: [12.16743, 51.26701], facing: 320, state: formed, frontage_m: 300, depth_m: 16 }
       - { t: 1632-11-16T10:50, at: [12.16750, 51.27250], facing: 300, state: moving, frontage_m: 300, depth_m: 16, note: "Crosses the Via Regia and wheels left" }
       - { t: 1632-11-16T11:15, at: [12.16450, 51.27520], facing: 250, state: formed, frontage_m: 300, depth_m: 16 }
@@ -8964,8 +8967,8 @@ units:
     strength: 507
     track:
       - { t: 1632-11-16T07:00, at: [12.12008, 51.24326], facing: 60, state: moving, frontage_m: 120, depth_m: 15 }
-      - { t: 1632-11-16T09:00, at: [12.15068, 51.24452], facing: 60, state: moving, frontage_m: 120, depth_m: 15 }
-      - { t: 1632-11-16T09:53, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 120, depth_m: 15 }
+      - { t: 1632-11-16T08:24, at: [12.15068, 51.24452], facing: 60, state: moving, frontage_m: 120, depth_m: 15 }
+      - { t: 1632-11-16T09:30, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 120, depth_m: 15 }
       - { t: 1632-11-16T10:30, at: [12.16704, 51.26727], facing: 320, state: formed, frontage_m: 120, depth_m: 15 }
       - { t: 1632-11-16T11:00, at: [12.16650, 51.27280], facing: 280, state: moving, frontage_m: 120, depth_m: 15 }
       - { t: 1632-11-16T11:45, at: [12.16220, 51.27370], facing: 250, state: engaged, frontage_m: 120, depth_m: 15 }
@@ -8981,8 +8984,8 @@ units:
     strength: 400
     track:
       - { t: 1632-11-16T07:00, at: [12.11746, 51.24254], facing: 60, state: moving, frontage_m: 80, depth_m: 16 }
-      - { t: 1632-11-16T09:00, at: [12.14785, 51.24484], facing: 60, state: moving, frontage_m: 80, depth_m: 16 }
-      - { t: 1632-11-16T09:57, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 80, depth_m: 16 }
+      - { t: 1632-11-16T08:24, at: [12.14785, 51.24484], facing: 60, state: moving, frontage_m: 80, depth_m: 16 }
+      - { t: 1632-11-16T09:36, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 80, depth_m: 16 }
       - { t: 1632-11-16T10:30, at: [12.16481, 51.26547], facing: 320, state: formed, frontage_m: 80, depth_m: 16 }
       - { t: 1632-11-16T11:00, at: [12.16400, 51.26900], facing: 300, state: moving, frontage_m: 80, depth_m: 16 }
       - { t: 1632-11-16T11:45, at: [12.16180, 51.27000], facing: 290, state: engaged, frontage_m: 80, depth_m: 16, note: "Stenbock shot in the foot" }
@@ -8999,8 +9002,8 @@ units:
     strength: 1575
     track:
       - { t: 1632-11-16T07:00, at: [12.11485, 51.24180], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T09:00, at: [12.14503, 51.24516], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T10:01, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T08:23, at: [12.14503, 51.24516], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T09:39, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T10:30, at: [12.16313, 51.26449], facing: 320, state: formed, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T11:00, at: [12.16180, 51.26880], facing: 300, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T11:30, at: [12.16120, 51.27120], facing: 285, state: engaged, frontage_m: 200, depth_m: 60, note: "Fire fight with Götz and Piccolomini" }
@@ -9018,7 +9021,7 @@ units:
     commander: brahe
     track:
       - { t: 1632-11-16T07:00, at: [12.11228, 51.24100], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T10:05, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T09:43, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T10:30, at: [12.16040, 51.26290], facing: 320, state: formed, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T11:00, at: [12.15775, 51.26626], facing: 330, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T11:30, at: [12.15713, 51.26799], facing: 330, state: engaged, frontage_m: 200, depth_m: 60, note: "Takes and spikes the small battery" }
@@ -9035,8 +9038,8 @@ units:
     echelon: company
     track:
       - { t: 1632-11-16T07:00, at: [12.11746, 51.24104], facing: 60, state: moving, frontage_m: 60, depth_m: 25 }
-      - { t: 1632-11-16T09:00, at: [12.14785, 51.24334], facing: 60, state: moving, frontage_m: 60, depth_m: 25 }
-      - { t: 1632-11-16T09:57, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 60, depth_m: 25 }
+      - { t: 1632-11-16T08:12, at: [12.14785, 51.24334], facing: 60, state: moving, frontage_m: 60, depth_m: 25 }
+      - { t: 1632-11-16T09:17, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 60, depth_m: 25 }
       - { t: 1632-11-16T10:00, at: [12.15865, 51.26237], facing: 320, state: formed, frontage_m: 60, depth_m: 25 }
       - { t: 1632-11-16T11:00, at: [12.15865, 51.26237], facing: 320, state: engaged, frontage_m: 60, depth_m: 25 }
       - { t: 1632-11-16T12:00, at: [12.15486, 51.26188], facing: 320, state: moving, frontage_m: 60, depth_m: 25, note: "Brought forward between the Green and Old Blue Brigades" }
@@ -9051,7 +9054,7 @@ units:
     strength: 1110
     track:
       - { t: 1632-11-16T07:00, at: [12.10714, 51.23940], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T10:13, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T09:46, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T10:30, at: [12.15767, 51.26131], facing: 320, state: formed, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T11:15, at: [12.15348, 51.26254], facing: 320, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T11:45, at: [12.14989, 51.26364], facing: 320, state: engaged, frontage_m: 200, depth_m: 60 }
@@ -9069,7 +9072,7 @@ units:
     strength: 2036
     track:
       - { t: 1632-11-16T07:00, at: [12.10457, 51.23860], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T10:17, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T09:47, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T10:30, at: [12.15495, 51.25971], facing: 320, state: formed, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T11:15, at: [12.15033, 51.26070], facing: 320, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T11:50, at: [12.14664, 51.26174], facing: 320, state: engaged, frontage_m: 200, depth_m: 60, note: "Assaults the windmill battery; some shelter by the miller’s house" }
@@ -9087,8 +9090,8 @@ units:
     strength: 423
     track:
       - { t: 1632-11-16T07:00, at: [12.10200, 51.23780], facing: 60, state: moving, frontage_m: 100, depth_m: 15 }
-      - { t: 1632-11-16T09:00, at: [12.13356, 51.24944], facing: 60, state: moving, frontage_m: 100, depth_m: 15 }
-      - { t: 1632-11-16T10:21, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 100, depth_m: 15 }
+      - { t: 1632-11-16T08:21, at: [12.13356, 51.24944], facing: 60, state: moving, frontage_m: 100, depth_m: 15 }
+      - { t: 1632-11-16T09:42, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 100, depth_m: 15 }
       - { t: 1632-11-16T10:30, at: [12.14855, 51.25597], facing: 320, state: formed, frontage_m: 100, depth_m: 15 }
       - { t: 1632-11-16T11:45, at: [12.14680, 51.25950], facing: 300, state: engaged, frontage_m: 100, depth_m: 15, note: "Against the musketeers in the Lützen gardens" }
       - { t: 1632-11-16T13:15, at: [12.14776, 51.25650], facing: 320, state: formed, frontage_m: 100, depth_m: 15 }
@@ -9105,7 +9108,7 @@ units:
     commander: bernhard
     track:
       - { t: 1632-11-16T07:00, at: [12.10200, 51.23780], facing: 60, state: moving, frontage_m: 420, depth_m: 16 }
-      - { t: 1632-11-16T10:25, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 420, depth_m: 16 }
+      - { t: 1632-11-16T09:45, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 420, depth_m: 16 }
       - { t: 1632-11-16T10:30, at: [12.15138, 51.25763], facing: 320, state: formed, frontage_m: 420, depth_m: 16 }
       - { t: 1632-11-16T11:45, at: [12.14750, 51.26089], facing: 320, state: moving, frontage_m: 420, depth_m: 16 }
       - { t: 1632-11-16T12:15, at: [12.14400, 51.26320], facing: 320, state: engaged, frontage_m: 420, depth_m: 16, note: "Through the gap by the windmills" }
@@ -9123,8 +9126,8 @@ units:
     strength: 690
     track:
       - { t: 1632-11-16T07:00, at: [12.12008, 51.24176], facing: 60, state: moving, frontage_m: 260, depth_m: 16 }
-      - { t: 1632-11-16T09:00, at: [12.15068, 51.24302], facing: 60, state: moving, frontage_m: 260, depth_m: 16 }
-      - { t: 1632-11-16T09:53, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 260, depth_m: 16 }
+      - { t: 1632-11-16T08:33, at: [12.15068, 51.24302], facing: 60, state: moving, frontage_m: 260, depth_m: 16 }
+      - { t: 1632-11-16T09:51, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 260, depth_m: 16 }
       - { t: 1632-11-16T10:45, at: [12.16984, 51.26473], facing: 320, state: formed, frontage_m: 260, depth_m: 16 }
       - { t: 1632-11-16T12:30, at: [12.16600, 51.27000], facing: 300, state: moving, frontage_m: 260, depth_m: 16 }
       - { t: 1632-11-16T12:50, at: [12.16400, 51.27350], facing: 280, state: engaged, frontage_m: 260, depth_m: 16 }
@@ -9141,8 +9144,8 @@ units:
     strength: 390
     track:
       - { t: 1632-11-16T07:00, at: [12.11746, 51.24104], facing: 60, state: moving, frontage_m: 160, depth_m: 16 }
-      - { t: 1632-11-16T09:00, at: [12.14785, 51.24334], facing: 60, state: moving, frontage_m: 160, depth_m: 16 }
-      - { t: 1632-11-16T09:57, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 160, depth_m: 16 }
+      - { t: 1632-11-16T08:27, at: [12.14785, 51.24334], facing: 60, state: moving, frontage_m: 160, depth_m: 16 }
+      - { t: 1632-11-16T09:46, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 160, depth_m: 16 }
       - { t: 1632-11-16T10:45, at: [12.17278, 51.26645], facing: 320, state: formed, frontage_m: 160, depth_m: 16 }
       - { t: 1632-11-16T12:30, at: [12.17750, 51.26500], facing: 60, state: moving, frontage_m: 160, depth_m: 16, note: "Over the Floßgraben against the Croats" }
       - { t: 1632-11-16T13:00, at: [12.17950, 51.26900], facing: 30, state: engaged, frontage_m: 160, depth_m: 16 }
@@ -9159,8 +9162,8 @@ units:
     commander: knyphausen
     track:
       - { t: 1632-11-16T07:00, at: [12.11485, 51.24030], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T09:00, at: [12.14503, 51.24366], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T10:01, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T08:31, at: [12.14503, 51.24366], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T09:58, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T10:45, at: [12.16743, 51.26332], facing: 320, state: formed, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T12:45, at: [12.16547, 51.26463], facing: 320, state: moving, frontage_m: 200, depth_m: 60, note: "Holds the line while the first line rallies behind it" }
       - { t: 1632-11-16T15:00, at: [12.16103, 51.26695], facing: 320, state: moving, frontage_m: 200, depth_m: 60 }
@@ -9176,8 +9179,8 @@ units:
     strength: 300
     track:
       - { t: 1632-11-16T07:00, at: [12.11228, 51.23950], facing: 60, state: moving, frontage_m: 70, depth_m: 16 }
-      - { t: 1632-11-16T09:00, at: [12.14221, 51.24398], facing: 60, state: moving, frontage_m: 70, depth_m: 16 }
-      - { t: 1632-11-16T10:05, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 70, depth_m: 16 }
+      - { t: 1632-11-16T08:32, at: [12.14221, 51.24398], facing: 60, state: moving, frontage_m: 70, depth_m: 16 }
+      - { t: 1632-11-16T10:06, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 70, depth_m: 16 }
       - { t: 1632-11-16T10:45, at: [12.16753, 51.26154], facing: 320, state: formed, frontage_m: 70, depth_m: 16 }
       - { t: 1632-11-16T13:00, at: [12.16508, 51.26318], facing: 320, state: moving, frontage_m: 70, depth_m: 16 }
       - { t: 1632-11-16T18:00, at: [12.16508, 51.26318], facing: 320, state: formed, frontage_m: 70, depth_m: 16 }
@@ -9190,8 +9193,8 @@ units:
     strength: 1726
     track:
       - { t: 1632-11-16T07:00, at: [12.10971, 51.23870], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T09:00, at: [12.13998, 51.24508], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T10:09, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T08:31, at: [12.13998, 51.24508], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T10:05, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T10:45, at: [12.16470, 51.26173], facing: 320, state: formed, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T12:45, at: [12.16274, 51.26304], facing: 320, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T15:00, at: [12.15937, 51.26623], facing: 320, state: moving, frontage_m: 200, depth_m: 60 }
@@ -9207,8 +9210,8 @@ units:
     strength: 1252
     track:
       - { t: 1632-11-16T07:00, at: [12.10714, 51.23790], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T09:00, at: [12.13781, 51.24625], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T10:13, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T08:33, at: [12.13781, 51.24625], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T10:08, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T10:45, at: [12.16197, 51.26013], facing: 320, state: formed, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T11:30, at: [12.15712, 51.26405], facing: 320, state: moving, frontage_m: 200, depth_m: 60, note: "Closes the gap in the centre" }
       - { t: 1632-11-16T13:15, at: [12.16033, 51.26163], facing: 320, state: moving, frontage_m: 200, depth_m: 60 }
@@ -9224,8 +9227,8 @@ units:
     strength: 1834
     track:
       - { t: 1632-11-16T07:00, at: [12.10457, 51.23710], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T09:00, at: [12.13563, 51.24742], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
-      - { t: 1632-11-16T10:17, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T08:34, at: [12.13563, 51.24742], facing: 60, state: moving, frontage_m: 200, depth_m: 60 }
+      - { t: 1632-11-16T10:09, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T10:45, at: [12.15924, 51.25854], facing: 320, state: formed, frontage_m: 200, depth_m: 60 }
       - { t: 1632-11-16T11:30, at: [12.15447, 51.26214], facing: 320, state: moving, frontage_m: 200, depth_m: 60, note: "Closes the gap in the centre" }
       - { t: 1632-11-16T13:15, at: [12.15739, 51.25991], facing: 320, state: moving, frontage_m: 200, depth_m: 60 }
@@ -9242,8 +9245,8 @@ units:
     strength: 1430
     track:
       - { t: 1632-11-16T07:00, at: [12.10200, 51.23630], facing: 60, state: moving, frontage_m: 400, depth_m: 16 }
-      - { t: 1632-11-16T09:00, at: [12.13356, 51.24794], facing: 60, state: moving, frontage_m: 400, depth_m: 16 }
-      - { t: 1632-11-16T10:21, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 400, depth_m: 16 }
+      - { t: 1632-11-16T08:31, at: [12.13356, 51.24794], facing: 60, state: moving, frontage_m: 400, depth_m: 16 }
+      - { t: 1632-11-16T10:05, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 400, depth_m: 16 }
       - { t: 1632-11-16T10:45, at: [12.15431, 51.25566], facing: 320, state: formed, frontage_m: 400, depth_m: 16 }
       - { t: 1632-11-16T12:15, at: [12.15012, 51.25874], facing: 320, state: moving, frontage_m: 400, depth_m: 16 }
       - { t: 1632-11-16T13:00, at: [12.14914, 51.25939], facing: 320, state: engaged, frontage_m: 400, depth_m: 16 }
@@ -9739,14 +9742,13 @@ people:
       - { t: 1632-11-16T14:00, kind: command, at: [12.16900, 51.26650], text: "Given command of the Swedish cavalry by Bernhard, by the Swedish Wikipedia account." }
   - id: brahe
     name: Nils Brahe
-    role: Major-general; commands the first-line infantry and the Yellow Brigade
+    role: Major-general; leads the Yellow Brigade (the King's guard) himself, and in name the first-line centre
     side: swedes
     track:
       - { t: 1632-11-16T07:00, with: sw-yellow }
-      - { t: 1632-11-16T13:00, at: [12.15900, 51.26300] }
-      - { t: 1632-11-16T13:30, at: [12.16000, 51.25900] }
     events:
-      - { t: 1632-11-16T12:50, kind: wounded, at: [12.15333, 51.26896], text: "Shot in the knee as his brigade is cut to pieces; carried off, he died at Naumburg fifteen days later." }
+      - { t: 1632-11-16T12:50, kind: wounded, at: [12.15333, 51.26896], text: "Shot in the knee as his brigade is cut to pieces between Baden's foot and the cuirassiers." }
+      - { t: 1632-11-16T13:30, kind: leaves, text: "Carried from the field. He is drawn with the Yellow Brigade's survivors until they are back in their own lines; how and when he was taken off is not recorded. He died at Naumburg fifteen days later." }
   - id: wallenstein
     name: Albrecht von Wallenstein
     role: Generalissimo; commands the Imperial army and its right wing
