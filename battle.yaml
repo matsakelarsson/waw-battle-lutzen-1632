@@ -4532,16 +4532,12 @@ terrain:
     landforms:
       - kind: ridge
         name: Hill 126 (spur of higher ground south of the battlefield)
-        line:
-          - [ 12.1585, 51.261 ]
-          - [ 12.1615, 51.2585 ]
-          - [ 12.1645, 51.257 ]
-          - [ 12.1675, 51.2555 ]
+        line: [[12.1655, 51.2588], [12.1661, 51.2572], [12.1665, 51.2555]]
         height_m: 1
-        width_m: 500
-        source: Schürger 2015, 198 and Fig. 55 (Hill 126, the only barely visible rise, 1,200 m south of the Imperial first line; battlefield 115.1-126.3 m); line from a 60 m smoothing of the Copernicus DEM, which peaks at 126.0 m along this spur
+        width_m: 400
+        source: "Schürger 2015, 198, Plate 14 and Fig. 55 (Hill 126, the only barely visible rise, 1,200 m south of the Imperial first line; from its top the Floßgraben is a row of trees on the horizon to the right, looking north); crest from the Copernicus DEM smoothed to about 150 m, which has a low nose of 125.5-126.5 m here, west of the canal, about 1 m above the ground 300 m to either side"
         estimate: true
-        why: The 350 m smoothing lowers the spur crest from about 126.0 to 125.0 m; this puts back the metre lost. Schürger's map marks the top about 600 m east of where the DEM has its crest, so the spur runs between the two
+        why: "The 350 m smoothing lowers the nose by about a metre; this puts it back. Placed west of the Floßgraben: the higher readings on the canal itself are its trees. It is the north end of ground that goes on rising gently to the south"
       - kind: hill
         name: Windmühlenhügel (windmill hill)
         at: [ 12.14576, 51.26269 ]
@@ -6070,10 +6066,10 @@ terrain:
     - kind: hill
       name: Hill 126
       named: false
-      line: [[12.1585, 51.261], [12.1615, 51.2585], [12.1645, 51.257], [12.1675, 51.2555]]
-      width_m: 500
-      text: "The only rise on the field anyone could notice, about 126 m high on a plain of 115 to 126 m: a long, low spur about 1,200 m south of the Imperial first line. No Protestant eyewitness mentions it, but it hid the Floßgraben from the Imperial line, which may have hampered the Imperial guns' first fire on the Swedes deploying beyond it. Drawn larger than it looks on the ground; where its crest runs is approximate."
-      source: Schürger 2015, 198 (Hill 126, the only barely visible elevation, 1,200 m south of the Imperial first line; it blocks the line of sight from the Imperial battle line to the Floßgraben) and Fig. 55; crest as the relief's ridge, placed approximately
+      line: [[12.1655, 51.2588], [12.1661, 51.2572], [12.1665, 51.2555]]
+      width_m: 280
+      text: "The only rise on the field anyone could notice, about 126 m high on a plain of 115 to 126 m: a low nose of higher ground, a metre or so above the fields either side, about 1,200 m south of the Imperial first line, with the ground going on rising gently beyond it to the south. No Protestant eyewitness mentions it, but it hid the Floßgraben from the Imperial line, which may have hampered the Imperial guns' first fire on the Swedes deploying beyond it. Its shading is stronger than anyone on the ground would have seen; where its top was is known only to a few hundred metres."
+      source: Schürger 2015, 198 (Hill 126, the only barely visible elevation, 1,200 m south of the Imperial first line; it blocks the line of sight from the Imperial battle line to the Floßgraben) and Fig. 55; Plate 14 (the view north from its top); its top placed from the Copernicus DEM, west of the Floßgraben
     - kind: wall
       name: Town wall of Lützen
       line:
@@ -9039,9 +9035,8 @@ units:
     track:
       - { t: 1632-11-16T07:00, at: [12.11746, 51.24104], facing: 60, state: moving, frontage_m: 60, depth_m: 25 }
       - { t: 1632-11-16T08:12, at: [12.14785, 51.24334], facing: 60, state: moving, frontage_m: 60, depth_m: 25 }
-      - { t: 1632-11-16T09:17, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 60, depth_m: 25 }
-      - { t: 1632-11-16T10:00, at: [12.15865, 51.26237], facing: 320, state: formed, frontage_m: 60, depth_m: 25 }
-      - { t: 1632-11-16T11:00, at: [12.15865, 51.26237], facing: 320, state: engaged, frontage_m: 60, depth_m: 25 }
+      - { t: 1632-11-16T09:17, at: [12.17000, 51.25350], facing: 340, state: moving, frontage_m: 60, depth_m: 25, note: "Over the Floßgraben by a 3 m bridge: each 24-pounder weighs about 3.5 t and needs 20 to 25 horses" }
+      - { t: 1632-11-16T10:00, at: [12.15865, 51.26237], facing: 320, state: engaged, frontage_m: 60, depth_m: 25, note: "Only three 24-pounders are up, firing back at under 1,000 m; the other pieces are still being brought over the Floßgraben" }
       - { t: 1632-11-16T12:00, at: [12.15486, 51.26188], facing: 320, state: moving, frontage_m: 60, depth_m: 25, note: "Brought forward between the Green and Old Blue Brigades" }
       - { t: 1632-11-16T12:15, at: [12.15486, 51.26188], facing: 320, state: engaged, frontage_m: 60, depth_m: 25 }
       - { t: 1632-11-16T18:00, at: [12.15486, 51.26188], facing: 320, state: formed, frontage_m: 60, depth_m: 25 }
@@ -9747,8 +9742,13 @@ people:
     track:
       - { t: 1632-11-16T07:00, with: sw-yellow }
     events:
+      - { t: 1632-11-16T10:30, kind: command, text: "In the first line with the Yellow Brigade, the King's guard in yellow and grey, which he leads himself. In name he commands the whole first-line centre, but the King and Bernhard take over the brigades next to their wings." }
+      - { t: 1632-11-16T11:00, kind: action, text: "Leads the brigade across the Via Regia under fire from the Imperial musketeers in the road ditches." }
+      - { t: 1632-11-16T11:30, kind: action, text: "Takes the small Imperial battery of four 24- and two 12-pounders, whose gunners mostly run, and spikes its guns." }
+      - { t: 1632-11-16T12:00, kind: action, text: "Turns on Comargo's regiment, veterans of up to thirteen years' service, and drives it back after a bitter fight." }
+      - { t: 1632-11-16T12:40, kind: action, text: "Pushes on towards Baden's regiment in the Imperial second line. The Swedish Brigade on his right has fallen back, and in the smoke of the guns and of burning Lützen he does not see how alone his brigade now is. Cuirassiers strike its open flank while its pikemen are locked with the foot." }
       - { t: 1632-11-16T12:50, kind: wounded, at: [12.15333, 51.26896], text: "Shot in the knee as his brigade is cut to pieces between Baden's foot and the cuirassiers." }
-      - { t: 1632-11-16T13:30, kind: leaves, text: "Carried from the field. He is drawn with the Yellow Brigade's survivors until they are back in their own lines; how and when he was taken off is not recorded. He died at Naumburg fifteen days later." }
+      - { t: 1632-11-16T13:30, kind: leaves, text: "Carried from the field. Only 324 of his 1,017 men come back relatively unhurt, fighting their way to their own lines; he is drawn with them until they are back, as how and when he was taken off is not recorded. He died at Naumburg fifteen days later." }
   - id: wallenstein
     name: Albrecht von Wallenstein
     role: Generalissimo; commands the Imperial army and its right wing
@@ -9920,7 +9920,7 @@ notes:
   - "What was added back. Three small landforms the smoothing removes are put back from the sources: the windmill hill (a metre or less, Schürger), the spur Schürger calls Hill 126 (a metre, from a lighter smoothing of the same data), and the Via Regia as a hollow way about 0.7 m deep and 24 m wide from the north ditch to the modern drain (the south ditch is gone), measured in Schürger's trial trenches. The Floßgraben, its arm to Lützen and the Mühlgraben are added as cuts 3 m wide; their depth (1.2-1.5 m) is a guess. The 1.5 m causeway the road crosses the Floßgraben on today dates from the late 18th century and is left out; Schürger found no sign of an older dike."
   - "What the soldiers walked on. Open, unfenced ploughland on loess: harvested stubble, fresh ploughing, young winter grain and fallow in long strips, with no hedges. Which strip was which is not known, so the map shows one kind for the plain. Known exceptions: the gardens round Lützen with their mud walls, the marshy banks of the Mühlgraben west of the town, the Floßgraben with its steep banks and trees (crossed only at a few 3 m wide bridges), the small wood or orchard at the deserted village of Großgöttern, and the Skölziger Holz east of the canal. The village gardens and the meadow strips along the canals are reasoned guesses."
   - The town. Lützen had about 300 houses inside a wall roughly 270 by 480 m, with gates north (Leipzig Gate), south (towards Weißenfels) and east. The wall is drawn along the town's edge on the 1710 field boundary map Schürger redrew (the map itself shows no walls), fitted to the ring streets that replaced it; the streets and blocks inside follow today's plan, which keeps the medieval layout. The castle stood outside the wall to the south-west, in a moat fed by the Mühlgraben (filled in 1825). The town burned during the battle. The villages are drawn as their old cores only; their outlines are guesses from today's farmsteads.
-  - "Open doubts. Hill 126: Schürger's map puts its top about 600 m east of where the elevation data has its crest. The Skölziger Holz: his text puts it 300 m east of the canal and 1,200 m south-east of the Imperial line, his map further east; drawn 300 m from the canal, it lies about 1.5 km from the nearest Imperial unit here. The windmills: the 1710 map puts them about 30 m north-west of the Via Regia, some 100 m east of where the battle file draws them now. The road east of the Schwedenstein: the 1710 map has it run east along the 120 m line and then north to the Leipzig bridge, not straight north-east. Merian names two gates besides the Leipzig Gate, Lützkenthor and Knoblochs Thor, but which is which is not known, and his S. Wolfgang (a chapel outside the town) was not placed."
+  - "Open doubts. Hill 126: placed where today's elevation data has a low nose of about 126 m just west of the Floßgraben, which agrees with Schürger's map; the surface model is noisy here by a metre (trees), so its top is known only to a few hundred metres. The Skölziger Holz: his text puts it 300 m east of the canal and 1,200 m south-east of the Imperial line, his map further east; drawn 300 m from the canal, it lies about 1.5 km from the nearest Imperial unit here. The windmills: the 1710 map puts them about 30 m north-west of the Via Regia, some 100 m east of where the battle file draws them now. The road east of the Schwedenstein: the 1710 map has it run east along the 120 m line and then north to the Leipzig bridge, not straight north-east. Merian names two gates besides the Leipzig Gate, Lützkenthor and Knoblochs Thor, but which is which is not known, and his S. Wolfgang (a chapel outside the town) was not placed."
 sources:
   - title: "André Schürger, The Battle of Lützen: an examination of 17th century military material culture (PhD thesis, University of Glasgow, 2015)"
     url: https://theses.gla.ac.uk/6508/
