@@ -4974,7 +4974,8 @@ terrain:
         estimate: true
         why: The width of the marsh is not given; 120 m across the valley floor is assumed
       - kind: meadow
-        name: Floßgraben banks
+        name: The Floßgraben (rafting canal of 1578) and its banks
+        label: Floßgraben
         polygon:
           - [ 12.16855, 51.2286 ]
           - [ 12.16867, 51.22867 ]
@@ -5232,12 +5233,13 @@ terrain:
           - [ 12.16832, 51.22867 ]
           - [ 12.16847, 51.22858 ]
           - [ 12.16855, 51.2286 ]
-        text: A narrow grass strip with trees and bushes along the canal, and stacks of float-wood; ploughland ran close to it
+        text: "A canal about 3 m wide, dug in the 1570s to float timber to Leipzig, with grassy banks: an obstacle that horse and guns had to cross at its bridges and fords."
         source: Schürger 2015, 202 (trees along the canal, from the copperplates; float-wood stored along its length)
         estimate: true
         why: The 1710 field map shows no meadows along the canal, so only a 20 m strip is drawn
       - kind: meadow
-        name: Meadows along the Floßgraben arm south-east of Lützen
+        name: The Floßgraben arm to Lützen, with its meadows
+        label: Floßgraben arm
         polygon:
           - [ 12.15538, 51.24444 ]
           - [ 12.15567, 51.24462 ]
@@ -5982,36 +5984,54 @@ terrain:
         source: "Reasoned: villages of the Leipzig plain were ringed by gardens and orchards (as round Lützen on Merian's 1650 view and the 1710 map)"
         estimate: true
         why: No 1632 village plan is known; a 35 m ring round the drawn core is assumed
+      - kind: woods
+        name: Schkeitbar wood
+        polygon:
+          - [ 12.1741, 51.2594 ]
+          - [ 12.1768, 51.2597 ]
+          - [ 12.1786, 51.2584 ]
+          - [ 12.1789, 51.2561 ]
+          - [ 12.1772, 51.2545 ]
+          - [ 12.1748, 51.2546 ]
+          - [ 12.1736, 51.2566 ]
+          - [ 12.1741, 51.2594 ]
+        text: A wood about 1,200 m south-east of the Imperial lines, across the Floßgraben. Older accounts named it; the archaeological surveys (Schürger) showed that the Skölziger Holz, a much smaller copse closer in, was the wood that shaped the deployments on the eastern flank.
+        source: Given by the editor, after Schürger (2015); drawn across the Floßgraben, about 1,200 m south-east of the Imperial left wing
+        estimate: true
+        why: Only its distance and direction are known; its outline is drawn round that point.
   features:
     - kind: road
-      name: Via Regia (road from Weissenfels to Leipzig)
+      name: Via Regia
       line:
-        - [ 12.1289, 51.2457 ]
-        - [ 12.1313, 51.2483 ]
-        - [ 12.1344, 51.2501 ]
-        - [ 12.1378, 51.252 ]
-        - [ 12.1399, 51.2533 ]
-        - [ 12.141, 51.2556 ]
-        - [ 12.1414, 51.2585 ]
-        - [ 12.1415, 51.2595 ]
-        - [ 12.1433, 51.2601 ]
-        - [ 12.145, 51.2612 ]
-        - [ 12.1469, 51.2623 ]
-        - [ 12.1497, 51.264 ]
-        - [ 12.152, 51.2654 ]
-        - [ 12.1549, 51.2671 ]
-        - [ 12.1572, 51.2684 ]
-      source: Line of the modern B87 (OpenStreetMap); Schürger 2015 found the old road ran straight for 1,350 m from Lützen to the Gustav Adolf memorial, a shallow hollow way about 24 m wide between its ditches
-    - kind: road
-      name: Via Regia beyond the bend (approximate)
-      line:
-        - [ 12.1572, 51.2684 ]
-        - [ 12.164, 51.2695 ]
-        - [ 12.169, 51.2728 ]
-        - [ 12.171, 51.2762 ]
-        - [ 12.1757, 51.279 ]
         - [ 12.18, 51.2815 ]
-      source: Schürger 2015, from the 1710 field map and trial trenches - the road turned east, then north over the Floßgraben (the 'Leipzig bridge'); drawn approximately, joining the modern B87 at the canal
+        - [ 12.1757, 51.279 ]
+        - [ 12.171, 51.2762 ]
+        - [ 12.169, 51.2728 ]
+        - [ 12.164, 51.2695 ]
+        - [ 12.1572, 51.2684 ]
+        - [ 12.15145, 51.26513 ]
+        - [ 12.14478, 51.26114 ]
+        - [ 12.1433, 51.2601 ]
+        - &a1 [ 12.14154, 51.25955 ]
+        - &a2 [ 12.14146, 51.25944 ]
+        - &a3 [ 12.14142, 51.25924 ]
+        - &a4 [ 12.14134, 51.25632 ]
+        - &a5 [ 12.14129, 51.25615 ]
+        - &a6 [ 12.14097, 51.25561 ]
+        - &a7 [ 12.14113, 51.25528 ]
+        - &a8 [ 12.14109, 51.25504 ]
+        - [ 12.1405, 51.2541 ]
+        - [ 12.1399, 51.2533 ]
+        - [ 12.1378, 51.252 ]
+        - [ 12.1344, 51.2501 ]
+        - [ 12.1313, 51.2483 ]
+        - [ 12.1289, 51.2457 ]
+        - [ 12.1245, 51.244 ]
+        - [ 12.121, 51.2425 ]
+        - [ 12.11863, 51.24138 ]
+        - [ 12.11768, 51.24094 ]
+      width_m: 12
+      source: Line of the modern B87 (OpenStreetMap); Schürger 2015 found the old road ran straight for 1,350 m from Lützen to the Gustav Adolf memorial, a shallow hollow way about 24 m wide between its ditches; through Lützen along its main street (OpenStreetMap, the 1710 field map via Schürger 2015); between Lützen and Röcken and beyond the bend approximate
     - kind: ditch
       name: Road ditch (north side)
       line:
@@ -6026,50 +6046,6 @@ terrain:
         - [ 12.15174, 51.26503 ]
         - [ 12.15762, 51.26846 ]
       source: As the north ditch; the south ditch itself was destroyed by a modern drain and gas pipeline (Schürger 2015)
-    - kind: stream
-      name: Floßgraben (rafting canal of 1578)
-      line:
-        - [ 12.159, 51.2379 ]
-        - [ 12.1553, 51.2447 ]
-        - [ 12.1602, 51.2477 ]
-        - [ 12.1668, 51.2521 ]
-        - [ 12.1712, 51.2542 ]
-        - [ 12.1731, 51.258 ]
-        - [ 12.1728, 51.2606 ]
-        - [ 12.1758, 51.2661 ]
-        - [ 12.178, 51.2688 ]
-        - [ 12.1771, 51.2706 ]
-        - [ 12.1716, 51.2708 ]
-        - [ 12.1694, 51.2722 ]
-        - [ 12.1713, 51.2758 ]
-        - [ 12.1714, 51.2792 ]
-        - [ 12.165, 51.2801 ]
-        - [ 12.161, 51.283 ]
-        - [ 12.1547, 51.289 ]
-      source: Modern course (OpenStreetMap, 'Elsterfloßgraben'); a narrow canal with steep banks, crossed only at a few 3 m wide bridges (Schürger 2015)
-    - kind: stream
-      name: Floßgraben branch to Lützen
-      line:
-        - [ 12.1553, 51.2447 ]
-        - [ 12.1538, 51.2488 ]
-        - [ 12.1523, 51.2508 ]
-        - [ 12.1505, 51.2538 ]
-        - [ 12.1464, 51.255 ]
-        - [ 12.1428, 51.2543 ]
-        - [ 12.1401, 51.2541 ]
-      source: Modern course (OpenStreetMap); whether it ran so in 1632 is not known
-    - kind: stream
-      name: Mühlgraben (mill race)
-      line:
-        - [ 12.1401, 51.2541 ]
-        - [ 12.1374, 51.2543 ]
-        - [ 12.1381, 51.2559 ]
-        - [ 12.1373, 51.2565 ]
-        - [ 12.1339, 51.2575 ]
-        - [ 12.1296, 51.258 ]
-        - [ 12.1233, 51.2577 ]
-        - [ 12.1182, 51.2571 ]
-      source: Modern course of the canal through and west of Lützen past the Untermühle (OpenStreetMap); identified here with the Mühlgraben, whose boggy banks and lack of bridges turned the Swedes south of the town (Schürger 2015)
     - kind: windmill
       name: ""
       at: [ 12.14578, 51.26236 ]
@@ -6180,14 +6156,14 @@ terrain:
       name: Main street (the Via Regia through the town)
       settlement: Lützen
       line:
-        - [ 12.14154, 51.25955 ]
-        - [ 12.14146, 51.25944 ]
-        - [ 12.14142, 51.25924 ]
-        - [ 12.14134, 51.25632 ]
-        - [ 12.14129, 51.25615 ]
-        - [ 12.14097, 51.25561 ]
-        - [ 12.14113, 51.25528 ]
-        - [ 12.14109, 51.25504 ]
+        - *a1
+        - *a2
+        - *a3
+        - *a4
+        - *a5
+        - *a6
+        - *a7
+        - *a8
       source: OpenStreetMap; the medieval street plan inside the walls survives (compare the 1710 field boundary map, Schürger Fig. 55)
     - kind: street
       settlement: Lützen
@@ -9923,6 +9899,7 @@ notes:
   - "What the soldiers walked on. Open, unfenced ploughland on loess: harvested stubble, fresh ploughing, young winter grain and fallow in long strips, with no hedges. Which strip was which is not known, so the map shows one kind for the plain. Known exceptions: the gardens round Lützen with their mud walls, the marshy banks of the Mühlgraben west of the town, the Floßgraben with its steep banks and trees (crossed only at a few 3 m wide bridges), the small wood or orchard at the deserted village of Großgöttern, and the Skölziger Holz east of the canal. The village gardens and the meadow strips along the canals are reasoned guesses."
   - The town. Lützen had about 300 houses inside a wall roughly 270 by 480 m, with gates north (Leipzig Gate), south (towards Weißenfels) and east. The wall line comes from the 1710 field boundary map Schürger redrew, fitted to the ring streets that replaced it; the streets and blocks inside follow today's plan, which keeps the medieval layout. The castle stood outside the wall to the south-west, in a moat fed by the Mühlgraben (filled in 1825). The town burned during the battle. The villages are drawn as their old cores only; their outlines are guesses from today's farmsteads.
   - "Open doubts. Hill 126: Schürger's map puts its top about 600 m east of where the elevation data has its crest. The Skölziger Holz: his text puts it 300 m east of the canal, his map further east. The windmills: the 1710 map puts them about 30 m north-west of the Via Regia, some 100 m east of where the battle file draws them now. The road east of the Schwedenstein: the 1710 map has it run east along the 120 m line and then north to the Leipzig bridge, not straight north-east. Merian names two gates besides the Leipzig Gate, Lützkenthor and Knoblochs Thor, but which is which is not known, and his S. Wolfgang (a chapel outside the town) was not placed."
+  - "Two woods lay east of the field: the Schkeitbar wood, about 1,200 m south-east of the Imperial lines across the Floßgraben, and the Skölziger Holz. Schürger's surveys showed that the Skölziger Holz was a much smaller copse, closer in, and that it was this one that shaped the deployments on the eastern flank. The Schkeitbar wood's outline is an estimate round its known distance and direction."
 sources:
   - title: "André Schürger, The Battle of Lützen: an examination of 17th century military material culture (PhD thesis, University of Glasgow, 2015)"
     url: https://theses.gla.ac.uk/6508/
