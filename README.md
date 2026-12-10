@@ -35,10 +35,23 @@ Glasgow, 2015), with the battlefield archaeology.
 - Nicklisch, Ramsthaler, Meller, Friederich, Alt: The face of war - trauma analysis of a mass grave from the Battle of Lützen (1632), PLOS ONE 2017
 - OpenStreetMap (town, castle, B87, Floßgraben, villages, Schwedenstein)
 
-Elevation: Copernicus GLO-30 DEM, © DLR e.V. 2010–2014 and © Airbus Defence
-and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and
-ESA. It shows today's ground, with its modern embankments and buildings; the
-features of 1632 are drawn over it.
+## The ground
+
+The ground is the battle's, not today's. The relief is estimated: today's
+elevation (Copernicus GLO-30 DEM, © DLR e.V. 2010–2014 and © Airbus Defence and
+Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA)
+smoothed to its broad lie, with the later works left out and filled in from the
+ground round them (the A9 and A38, the railways, the Gustav Adolf lignite mine
+south of Röcken, landfills, spoil heaps, later suburbs and woods); then the
+landforms the sources tell of are added: the Via Regia's hollow way (Schürger's
+trenches), the windmill hill, the rise of Hill 126, the Floßgraben and its arm.
+Smoothed this way, the battlefield lies at 115–126 m, as Schürger measured it.
+The ground cover is the open loess ploughland of November, after the harvest,
+with Lützen's walled gardens, the wet ground by the Mühlgraben, meadows and
+village gardens; Lützen within its wall, gates and castle moat follows the 1710
+field map (via Schürger) and Merian's 1650 view. Houses are drawn along the
+streets of each block at the period's sizes: the sources give the blocks, not
+each house. What is estimated is marked so in `battle.yaml`, with why.
 
 ## Working on it
 
