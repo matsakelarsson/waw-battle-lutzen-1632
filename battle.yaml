@@ -7,6 +7,7 @@ war: thirty-years-war
 step: 10
 start: 1632-11-16T07:00
 end: 1632-11-16T18:00
+utc_offset: "+01:00"   # Schürger's modern local time: his first light at 7 and last at 5 (note 715) are civil dawn and dusk by Central European Time (06:54, 16:58), not local mean time (06:43, 16:46)
 view:
   center: [12.15000, 51.26200]
   size_km: [7, 5]
@@ -9899,7 +9900,6 @@ moments:
 weather:
   text: "A calm, damp November day. Every eyewitness agrees there was no fog at dawn; the famous 'Lützen fog' was most likely morning haze over the humid plain, thickened by gun smoke that hung along the lines and by the smoke of the burning town, which together cut visibility through the day (Schürger). First light about 07:00, last light about 17:00. How thick the haze was hour by hour is an estimate; the wind is not known, so the smoke is drawn spreading where it rose."
   source: "Schürger 2015, 249-251 (8.1.1, the 'Lützen fog'), 253 (note 715: 7am first and 5pm last light) and 328 (Lützen set on fire just before the battle, Fleetwood and the Swedish HQ)"
-  light: { first: 1632-11-16T07:00, last: 1632-11-16T17:00 }
   haze:
     - { t: 1632-11-16T07:00, amount: 0.55 }
     - { t: 1632-11-16T09:30, amount: 0.4 }
