@@ -6041,6 +6041,7 @@ terrain:
       source: As above; approximate; position from the 1710 field map as redrawn by Schürger (2015), georeferenced
     - kind: hill
       name: Windmühlenhügel
+      aliases: [the windmills, the windmill battery, the mills]
       at: [ 12.14418, 51.26325 ]
       source: The windmill hills were slight rises of a metre or less (Schürger 2015)
     - kind: building
@@ -6053,6 +6054,7 @@ terrain:
       source: North of the road by the mills on the 1710 field map (Schürger 2015); approximate
     - kind: wall
       name: Mud walls of the Lützen gardens
+      aliases: [the walled gardens, the Lützen gardens, the gardens]
       line:
         - [ 12.143, 51.2603 ]
         - [ 12.144, 51.2612 ]
@@ -6072,6 +6074,7 @@ terrain:
       source: Schürger 2015, 198 (Hill 126, the only barely visible elevation, 1,200 m south of the Imperial first line; it blocks the line of sight from the Imperial battle line to the Floßgraben) and 256-257 (the small battery's view blocked by it at 1,200 m), Fig. 55 and Plate 14 (the view north from its top); placed from those two distances
     - kind: wall
       name: Town wall of Lützen
+      aliases: [the town walls]
       line:
         - [ 12.14005, 51.25945 ]
         - [ 12.1406, 51.25968 ]
@@ -6116,6 +6119,7 @@ terrain:
       source: "Burgenwelt, Schloss Lützen (built as a water castle standing in a small lake, on oak piles; the moat filled in 1825); German Wikipedia, Schloss Lützen (made a Renaissance water castle in 1538). The 1710 map has the Mühlgraben run past the castle (Schürger Fig. 55) (estimate: Shape and width unknown; drawn as a ring about 17 m out from the building, fed by the Mühlgraben)"
     - kind: castle
       name: Lützen castle
+      aliases: [the castle]
       polygon:
         - [ 12.13974, 51.255 ]
         - [ 12.14011, 51.25482 ]
