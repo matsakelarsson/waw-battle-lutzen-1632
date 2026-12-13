@@ -9,7 +9,7 @@ Lützen".
 (`#/t/12:50/follow/gustavus` follows Gustavus Adolphus to where tradition puts
 his death).
 
-- 50 units: both armies' brigades, foot squadrons, cavalry, guns and baggage,
+- 52 units: both armies' brigades, foot squadrons, cavalry, guns and baggage,
   with Pappenheim's horse arriving about noon and his foot at dusk.
 - 10 people to follow: Gustavus Adolphus, Bernhard of Saxe-Weimar,
   Knyphausen, Stålhandske, Nils Brahe, Wallenstein, Holk, Piccolomini,
