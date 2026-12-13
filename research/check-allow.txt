@@ -1,0 +1,16 @@
+# Findings of `npm run tracks` (tools/check-tracks.mjs) that the battle means.
+
+# Companies of musketeers stood among the cavalry squadrons of each wing (moment 10:30); they are drawn on the
+# horse they were posted with.
+overlap sw-right-cav × sw-right-musk
+
+# The windmill battery stood at the right end of the Imperial first line, where Waldstein's squadron's frontage
+# meets the mills (Schürger's line of five 153 m squadrons over 1,035 m ends there); the squadron counter-attacks
+# through the guns at 13:00 and retakes them at 16:45. Moving either would break the measured line or the mills.
+overlap imp-mill-battery × imp-sq1
+
+# The road-ditch musketeers were ranks sent forward from the foot squadrons, not a unit of their own: driven
+# from the ditch they fall back into their squadron (Colloredo's on the right centre, Breuner's on the left
+# centre), and leave the field with it in the evening.
+overlap imp-sq2 × imp-ditch-right
+overlap imp-sq4 × imp-ditch-left

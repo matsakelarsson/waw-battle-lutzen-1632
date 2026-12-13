@@ -58,5 +58,7 @@ each house. What is estimated is marked so in `battle.yaml`, with why.
 Made from [waw-battle-template](https://github.com/matsakelarsson/waw-battle-template):
 its README tells the `battle.yaml` format and BATTLES.md how battle sites
 work. `npm install`, `npm test`, `npm run build`, `node tools/serve.mjs`.
+`npm run tracks` checks the tracks; the findings the battle means are listed,
+with why, in `research/check-allow.txt`.
 
 GPL-3.0 (LICENSE).
