@@ -61,4 +61,4 @@ work. `npm install`, `npm test`, `npm run build`, `node tools/serve.mjs`.
 `npm run tracks` checks the tracks; the findings the battle means are listed,
 with why, in `research/check-allow.txt`.
 
-GPL-3.0 (LICENSE).
+GPL-3.0 (LICENSE), with the attribution terms in NOTICE.md.
