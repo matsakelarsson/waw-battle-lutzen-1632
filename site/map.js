@@ -617,3 +617,4 @@ export class TerrainLayer {
     ctx.drawImage(this.canvas, -M + (w.cx - cam.cx) * cam.scale, -M + (cam.cy - w.cy) * cam.scale, W, H);
   }
 }
+// template check test, not to be merged
